@@ -1,0 +1,64 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #edcfcf;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #003b4a;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #2d3436;
+    margin-bottom: 30px;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin: 20px 0;
+}
+
+.links {
+    list-style: none;
+    padding: 0;
+}
+
+.link-item {
+    margin: 15px auto;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 256px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #2d3436;
+    font-weight: bold;
+    display: block;
+}
+
+.creditos {
+    margin-top: 40px;
+    color: #465454;
+    font-size: 0.9rem;
+}
